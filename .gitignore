@@ -5,3 +5,6 @@ obj/
 .idea/
 *.user
 external/
+
+# TMOS local state
+.claude/state/
