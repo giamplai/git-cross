@@ -48,7 +48,7 @@ quality (each: command, or NOT-CONFIGURED):
   coverage:  NOT-CONFIGURED   thresholds: none   baseline: NOT-MEASURED
   complexity limit: default (cyclomatic 10 / 40 lines / 4 params)
 
-specs: features: doc/features/   flows: doc/flows/   traceability: NONE (no rule test yet)   runner: NONE (traceability only)
+specs: features: doc/features/   flows: doc/flows/   traceability: NONE (no rule test yet)   adr: docs/adr/   runner: NONE (traceability only)
 
 code-intel: available: rg (UNVERIFIED others); recommended: L0/L1 default, L3 (LSP) only for cross-project renames; lsp: not-configured; note: small codebase (~80 tracked source files)
 
